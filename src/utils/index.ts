@@ -129,3 +129,66 @@ ${css}
 </body>
 </html>`;
 }
+// Sound utility
+export function playTwinkleSound(): void {
+    const AudioContextClass = window.AudioContext || (window as any).webkitAudioContext;
+    if (!AudioContextClass) return;
+
+    const ctx = new AudioContextClass();
+
+    function playNote(freq: number, startTime: number, duration: number, volume: number) {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, startTime);
+
+        gain.gain.setValueAtTime(0, startTime);
+        gain.gain.linearRampToValueAtTime(volume, startTime + 0.01);
+        gain.gain.exponentialRampToValueAtTime(0.001, startTime + duration);
+
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+
+        osc.start(startTime);
+        osc.stop(startTime + duration);
+    }
+
+    const now = ctx.currentTime;
+    // Fast high-pitched notes for "twinkle"
+    playNote(880, now, 0.1, 0.1);      // A5
+    playNote(1318.51, now + 0.05, 0.1, 0.1); // E6
+    playNote(1760, now + 0.1, 0.15, 0.08); // A6
+    playNote(2093, now + 0.15, 0.2, 0.05); // C7
+}
+
+export function playSadSound(): void {
+    const AudioContextClass = window.AudioContext || (window as any).webkitAudioContext;
+    if (!AudioContextClass) return;
+
+    const ctx = new AudioContextClass();
+
+    function playNote(freq: number, startTime: number, duration: number, volume: number) {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, startTime);
+
+        gain.gain.setValueAtTime(0, startTime);
+        gain.gain.linearRampToValueAtTime(volume, startTime + 0.01);
+        gain.gain.exponentialRampToValueAtTime(0.001, startTime + duration);
+
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+
+        osc.start(startTime);
+        osc.stop(startTime + duration);
+    }
+
+    const now = ctx.currentTime;
+    // Descending minor notes for "sad" effect
+    playNote(329.63, now, 0.3, 0.1);    // E4
+    playNote(261.63, now + 0.2, 0.4, 0.1); // C4
+    playNote(220.00, now + 0.4, 0.6, 0.08); // A3
+}

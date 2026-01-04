@@ -101,13 +101,13 @@ export interface Translation {
 export const translations: Record<Language, Translation> = {
     ko: {
         app: {
-            title: 'CSS 텍스트 효과 100선',
+            title: 'CSS 텍스트 효과 100',
             subtitle: '완벽 가이드',
             description: '100가지 다양한 CSS 텍스트 효과를 학습하고 코드를 복사하세요.',
         },
         header: {
             logo: 'CSS 텍스트 효과',
-            logoSub: '100선',
+            logoSub: '100',
             viewedCount: '학습',
             learning: '학습 진행률',
         },
@@ -175,7 +175,7 @@ export const translations: Record<Language, Translation> = {
             bookmarked: '북마크 보기',
         },
         footer: {
-            copyright: '© 2026 CSS 텍스트 효과 100선. All rights reserved.',
+            copyright: '© 2026 CSS 텍스트 효과 100. All rights reserved.',
             developer: '개발자: Jinho Jung',
         },
         theme: {

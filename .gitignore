@@ -22,3 +22,13 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment & Secrets
+.env*
+*.pem
+*.key
+deploy.sh
+
+# Temporary files
+tmp/
+temp/
