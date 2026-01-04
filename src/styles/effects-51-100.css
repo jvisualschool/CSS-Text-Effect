@@ -1,0 +1,695 @@
+/* Text Effects 51-100 */
+
+/* 51. Basic Stroke */
+.text-effect-51 {
+    font-size: 3rem;
+    color: transparent;
+    -webkit-text-stroke: 2px var(--text-primary);
+}
+
+/* 52. Filled Stroke */
+.text-effect-52 {
+    font-size: 3rem;
+    color: var(--bg-primary);
+    -webkit-text-stroke: 2px var(--accent-color);
+}
+
+/* 53. Gradient Stroke */
+.text-effect-53 {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    -webkit-text-stroke: 1px rgba(102, 126, 234, 0.3);
+}
+
+/* 54. Thick Stroke */
+.text-effect-54 {
+    font-size: 3rem;
+    color: transparent;
+    -webkit-text-stroke: 4px var(--accent-color);
+}
+
+/* 55. Dashed Stroke Effect */
+.text-effect-55 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    text-shadow: -1px -1px 0 var(--accent-color), 1px -1px 0 var(--accent-color), -1px 1px 0 var(--accent-color), 1px 1px 0 var(--accent-color);
+}
+
+/* 56. Double Stroke */
+.text-effect-56 {
+    font-size: 3rem;
+    color: var(--bg-primary);
+    text-shadow: -2px -2px 0 var(--text-primary), 2px -2px 0 var(--text-primary), -2px 2px 0 var(--text-primary), 2px 2px 0 var(--text-primary), -4px -4px 0 var(--accent-color), 4px -4px 0 var(--accent-color), -4px 4px 0 var(--accent-color), 4px 4px 0 var(--accent-color);
+}
+
+/* 57. Glow Stroke */
+.text-effect-57 {
+    font-size: 3rem;
+    color: transparent;
+    -webkit-text-stroke: 2px var(--accent-color);
+    text-shadow: 0 0 10px var(--accent-color), 0 0 20px var(--accent-color);
+}
+
+/* 58. Animated Stroke */
+.text-effect-58 {
+    font-size: 3rem;
+    color: transparent;
+    -webkit-text-stroke: 2px var(--accent-color);
+    animation: strokePulse 2s infinite;
+}
+
+@keyframes strokePulse {
+
+    0%,
+    100% {
+        -webkit-text-stroke-width: 1px;
+    }
+
+    50% {
+        -webkit-text-stroke-width: 3px;
+    }
+}
+
+/* 59. Offset Stroke */
+.text-effect-59 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    position: relative;
+}
+
+.text-effect-59::before {
+    content: attr(data-text);
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    color: transparent;
+    -webkit-text-stroke: 2px var(--accent-color);
+    z-index: -1;
+}
+
+/* 60. Hover Stroke Change */
+.text-effect-60 {
+    font-size: 3rem;
+    color: var(--bg-tertiary);
+    -webkit-text-stroke: 2px var(--text-primary);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.text-effect-60:hover {
+    -webkit-text-stroke-color: var(--accent-color);
+    color: var(--bg-secondary);
+}
+
+/* 61. Skew Text */
+.text-effect-61 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    transform: skewX(-10deg);
+    display: inline-block;
+}
+
+/* 62. Perspective Text */
+.text-effect-62 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    transform: perspective(300px) rotateX(20deg);
+    display: inline-block;
+}
+
+/* 63. 3D Rotate */
+.text-effect-63 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    transform: perspective(500px) rotateY(15deg);
+    display: inline-block;
+}
+
+/* 64. Reflect Text */
+.text-effect-64 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    position: relative;
+}
+
+.text-effect-64::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    transform: scaleY(-1);
+    opacity: 0.3;
+    background: linear-gradient(transparent 0%, var(--text-primary) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* 65. Stack Text */
+.text-effect-65 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    position: relative;
+}
+
+.text-effect-65::before,
+.text-effect-65::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.text-effect-65::before {
+    color: rgba(255, 0, 0, 0.5);
+    transform: translate(-2px, -2px);
+}
+
+.text-effect-65::after {
+    color: rgba(0, 255, 255, 0.5);
+    transform: translate(2px, 2px);
+}
+
+/* 66. Stretched Text */
+.text-effect-66 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    transform: scaleX(1.5);
+    display: inline-block;
+}
+
+/* 67. Compressed Text */
+.text-effect-67 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    transform: scaleY(1.5);
+    display: inline-block;
+}
+
+/* 68. Rotate Hover */
+.text-effect-68 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    display: inline-block;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.text-effect-68:hover {
+    transform: rotateZ(5deg) scale(1.1);
+}
+
+/* 69. Arc Text */
+.text-effect-69 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    transform: perspective(200px) rotateX(-10deg);
+    display: inline-block;
+}
+
+/* 70. Flip Card Text */
+.text-effect-70 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    display: inline-block;
+    animation: flipCard 4s ease-in-out infinite;
+}
+
+@keyframes flipCard {
+
+    0%,
+    45% {
+        transform: rotateY(0deg);
+    }
+
+    50%,
+    95% {
+        transform: rotateY(180deg);
+    }
+
+    100% {
+        transform: rotateY(360deg);
+    }
+}
+
+/* 71. Clip Circle */
+.text-effect-71 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    clip-path: circle(50% at 50% 50%);
+}
+
+/* 72. Clip Polygon */
+.text-effect-72 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+/* 73. Animated Clip */
+.text-effect-73 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    animation: clipReveal 2s ease-in-out infinite;
+}
+
+@keyframes clipReveal {
+    0% {
+        clip-path: inset(0 100% 0 0);
+    }
+
+    50% {
+        clip-path: inset(0 0 0 0);
+    }
+
+    100% {
+        clip-path: inset(0 100% 0 0);
+    }
+}
+
+/* 74. Mask Gradient */
+.text-effect-74 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    -webkit-mask-image: linear-gradient(90deg, transparent, black 20%, black 80%, transparent);
+    mask-image: linear-gradient(90deg, transparent, black 20%, black 80%, transparent);
+}
+
+/* 75. Animated Mask */
+.text-effect-75 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    background: linear-gradient(90deg, var(--accent-color), var(--text-primary), var(--accent-color));
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: maskSlide 2s linear infinite;
+}
+
+@keyframes maskSlide {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 200% 50%;
+    }
+}
+
+/* 76. Spotlight Effect */
+.text-effect-76 {
+    font-size: 3rem;
+    color: var(--text-muted);
+    position: relative;
+}
+
+.text-effect-76::before {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: var(--text-primary);
+    -webkit-mask-image: radial-gradient(circle 40px, black 50%, transparent 100%);
+    mask-image: radial-gradient(circle 40px, black 50%, transparent 100%);
+    -webkit-mask-position: 0 0;
+    mask-position: 0 0;
+    animation: spotlightMove 3s ease-in-out infinite;
+}
+
+@keyframes spotlightMove {
+
+    0%,
+    100% {
+        -webkit-mask-position: -50px 0;
+        mask-position: -50px 0;
+    }
+
+    50% {
+        -webkit-mask-position: 200px 0;
+        mask-position: 200px 0;
+    }
+}
+
+/* 77. Vertical Clip */
+.text-effect-77 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    animation: verticalClip 2s ease-in-out infinite;
+}
+
+@keyframes verticalClip {
+    0% {
+        clip-path: inset(100% 0 0 0);
+    }
+
+    50% {
+        clip-path: inset(0 0 0 0);
+    }
+
+    100% {
+        clip-path: inset(100% 0 0 0);
+    }
+}
+
+/* 78. Split Reveal */
+.text-effect-78 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    animation: splitReveal 2.5s ease-in-out infinite;
+}
+
+@keyframes splitReveal {
+    0% {
+        clip-path: inset(0 50% 0 50%);
+    }
+
+    50% {
+        clip-path: inset(0 0 0 0);
+    }
+
+    100% {
+        clip-path: inset(0 50% 0 50%);
+    }
+}
+
+/* 79. Wave Clip */
+.text-effect-79 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    clip-path: ellipse(60% 80% at 50% 50%);
+}
+
+/* 80. Star Clip */
+.text-effect-80 {
+    font-size: 3rem;
+    color: var(--accent-color);
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+/* 81. Retro Outline */
+.text-effect-81 {
+    font-size: 3rem;
+    color: #f4a460;
+    text-shadow: 3px 3px 0 #8b4513, -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff;
+    letter-spacing: 4px;
+}
+
+/* 82. Vintage Stamp */
+.text-effect-82 {
+    font-size: 3rem;
+    color: #8b0000;
+    text-shadow: 2px 2px 0 rgba(139, 0, 0, 0.3);
+    letter-spacing: 10px;
+    text-transform: uppercase;
+}
+
+/* 83. 80s Style */
+.text-effect-83 {
+    font-size: 3rem;
+    background: linear-gradient(180deg, #ff00ff 0%, #00ffff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 4px 4px 0 rgba(255, 0, 255, 0.3);
+}
+
+/* 84. Neon Retro */
+.text-effect-84 {
+    font-size: 3rem;
+    color: #ff6ec7;
+    text-shadow: 0 0 5px #ff6ec7, 0 0 10px #ff6ec7, 0 0 20px #ff6ec7, 0 0 40px #ff1493;
+}
+
+/* 85. Disco Style */
+.text-effect-85 {
+    font-size: 3rem;
+    background: linear-gradient(45deg, #ff0000, #ff7700, #ffff00, #00ff00, #0077ff, #ff00ff);
+    background-size: 600% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: disco 1s linear infinite;
+}
+
+@keyframes disco {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 600% 50%;
+    }
+}
+
+/* 86. Typewriter */
+.text-effect-86 {
+    font-size: 2.5rem;
+    font-family: 'Courier New', monospace;
+    color: var(--text-primary);
+    border-right: 2px solid var(--text-primary);
+    padding-right: 5px;
+}
+
+/* 87. Letterpress */
+.text-effect-87 {
+    font-size: 3rem;
+    color: var(--bg-tertiary);
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5), 0 -1px 0 rgba(0, 0, 0, 0.5);
+}
+
+/* 88. Newspaper */
+.text-effect-88 {
+    font-size: 3rem;
+    color: #333;
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.1);
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+/* 89. Western Style */
+.text-effect-89 {
+    font-size: 3rem;
+    color: #8b4513;
+    text-shadow: 2px 2px 0 #d2691e, 4px 4px 0 rgba(0, 0, 0, 0.3);
+    letter-spacing: 5px;
+}
+
+/* 90. Art Deco */
+.text-effect-90 {
+    font-size: 3rem;
+    color: #d4af37;
+    text-shadow: 1px 1px 0 #b8860b, 2px 2px 0 #8b6914;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+}
+
+/* 91. Hologram */
+.text-effect-91 {
+    font-size: 3rem;
+    color: rgba(255, 255, 255, 0.8);
+    text-shadow: 0 0 5px rgba(0, 255, 255, 0.8), 0 0 10px rgba(255, 0, 255, 0.6);
+    animation: hologramFlicker 0.1s infinite alternate;
+}
+
+@keyframes hologramFlicker {
+    0% {
+        opacity: 0.8;
+        transform: translateX(0);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(1px);
+    }
+}
+
+/* 92. Scan Line */
+.text-effect-92 {
+    font-size: 3rem;
+    color: #00ff00;
+    position: relative;
+    font-family: monospace;
+}
+
+.text-effect-92::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background: repeating-linear-gradient(transparent, transparent 2px, rgba(0, 0, 0, 0.3) 2px, rgba(0, 0, 0, 0.3) 4px);
+}
+
+/* 93. Terminal Style */
+.text-effect-93 {
+    font-size: 2.5rem;
+    color: #00ff00;
+    font-family: monospace;
+    text-shadow: 0 0 5px #00ff00;
+    animation: terminalBlink 1s step-end infinite;
+}
+
+@keyframes terminalBlink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
+}
+
+/* 94. Chromatic Aberration */
+.text-effect-94 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    position: relative;
+}
+
+.text-effect-94::before,
+.text-effect-94::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.text-effect-94::before {
+    color: rgba(255, 0, 0, 0.7);
+    transform: translateX(-3px);
+}
+
+.text-effect-94::after {
+    color: rgba(0, 255, 255, 0.7);
+    transform: translateX(3px);
+}
+
+/* 95. Pixelate Effect */
+.text-effect-95 {
+    font-size: 3rem;
+    color: var(--accent-color);
+    font-family: monospace;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.5);
+}
+
+/* 96. Glass Effect */
+.text-effect-96 {
+    font-size: 3rem;
+    color: rgba(255, 255, 255, 0.9);
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(5px);
+}
+
+/* 97. Split Color */
+.text-effect-97 {
+    font-size: 3rem;
+    background: linear-gradient(180deg, var(--accent-color) 50%, var(--text-primary) 50%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* 98. Highlight Effect */
+.text-effect-98 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    position: relative;
+    display: inline-block;
+}
+
+.text-effect-98::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    background: rgba(255, 255, 0, 0.3);
+    z-index: -1;
+}
+
+/* 99. Underline Animation */
+.text-effect-99 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    position: relative;
+    display: inline-block;
+}
+
+.text-effect-99::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--accent-color);
+    animation: underlineSlide 2s ease-in-out infinite;
+}
+
+@keyframes underlineSlide {
+    0% {
+        transform: scaleX(0);
+        transform-origin: left;
+    }
+
+    50% {
+        transform: scaleX(1);
+        transform-origin: left;
+    }
+
+    51% {
+        transform: scaleX(1);
+        transform-origin: right;
+    }
+
+    100% {
+        transform: scaleX(0);
+        transform-origin: right;
+    }
+}
+
+/* 100. Magic Sparkle */
+.text-effect-100 {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #f5af19, #f12711, #f5af19, #f12711);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: magicSparkle 3s ease infinite;
+    text-shadow: 0 0 20px rgba(245, 175, 25, 0.5);
+}
+
+@keyframes magicSparkle {
+    0% {
+        background-position: 0% 50%;
+        filter: brightness(1);
+    }
+
+    25% {
+        filter: brightness(1.2);
+    }
+
+    50% {
+        background-position: 100% 50%;
+        filter: brightness(1);
+    }
+
+    75% {
+        filter: brightness(1.2);
+    }
+
+    100% {
+        background-position: 0% 50%;
+        filter: brightness(1);
+    }
+}

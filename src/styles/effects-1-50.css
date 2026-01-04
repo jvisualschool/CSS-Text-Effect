@@ -1,0 +1,735 @@
+/* Text Effects 1-50 */
+
+/* 1. Gradient Text */
+.text-effect-1 {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* 2. Glow Text */
+.text-effect-2 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    text-shadow: 0 0 10px var(--accent-color), 0 0 20px var(--accent-color), 0 0 30px var(--accent-color);
+}
+
+/* 3. Neon Text */
+.text-effect-3 {
+    font-size: 3rem;
+    color: #fff;
+    text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #00ff88, 0 0 40px #00ff88;
+    animation: neonPulse 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes neonPulse {
+    from {
+        text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #00ff88, 0 0 40px #00ff88;
+    }
+
+    to {
+        text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 40px #00ff88, 0 0 80px #00ff88;
+    }
+}
+
+/* 4. 3D Text */
+.text-effect-4 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    text-shadow: 1px 1px 0 #666, 2px 2px 0 #555, 3px 3px 0 #444, 4px 4px 0 #333, 5px 5px 5px rgba(0, 0, 0, 0.4);
+}
+
+/* 5. Outline Text */
+.text-effect-5 {
+    font-size: 3rem;
+    color: transparent;
+    -webkit-text-stroke: 2px var(--accent-color);
+}
+
+/* 6. Double Outline */
+.text-effect-6 {
+    font-size: 3rem;
+    color: var(--bg-primary);
+    text-shadow: -1px -1px 0 var(--text-primary), 1px -1px 0 var(--text-primary), -1px 1px 0 var(--text-primary), 1px 1px 0 var(--text-primary), -3px -3px 0 var(--accent-color), 3px -3px 0 var(--accent-color), -3px 3px 0 var(--accent-color), 3px 3px 0 var(--accent-color);
+}
+
+/* 7. Retro Text */
+.text-effect-7 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    text-shadow: 3px 3px 0 var(--accent-color), 6px 6px 0 var(--border-color);
+    letter-spacing: 5px;
+}
+
+/* 8. Metallic Text */
+.text-effect-8 {
+    font-size: 3rem;
+    background: linear-gradient(180deg, #e8e8e8 0%, #888 45%, #555 50%, #888 55%, #e8e8e8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* 9. Emboss Text */
+.text-effect-9 {
+    font-size: 3rem;
+    color: var(--bg-tertiary);
+    text-shadow: -1px -1px 1px rgba(255, 255, 255, 0.3), 1px 1px 1px rgba(0, 0, 0, 0.8);
+}
+
+/* 10. Inset Text */
+.text-effect-10 {
+    font-size: 3rem;
+    color: var(--bg-secondary);
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.3), 0 -1px 0 rgba(0, 0, 0, 0.7);
+}
+
+/* 11. Typing Effect */
+.text-effect-11 {
+    font-size: 2.5rem;
+    color: var(--text-primary);
+    overflow: hidden;
+    border-right: 3px solid var(--accent-color);
+    white-space: nowrap;
+    animation: typing 3s steps(15) infinite, blink11 0.5s step-end infinite alternate;
+    width: 15ch;
+}
+
+@keyframes typing {
+
+    0%,
+    100% {
+        width: 0;
+    }
+
+    50% {
+        width: 15ch;
+    }
+}
+
+@keyframes blink11 {
+    50% {
+        border-color: transparent;
+    }
+}
+
+/* 12. Wave Text */
+.text-effect-12 {
+    font-size: 3rem;
+    display: flex;
+}
+
+.text-effect-12 span {
+    color: var(--text-primary);
+    animation: wave 1s ease-in-out infinite;
+}
+
+.text-effect-12 span:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.text-effect-12 span:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.text-effect-12 span:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.text-effect-12 span:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+.text-effect-12 span:nth-child(5) {
+    animation-delay: 0.4s;
+}
+
+.text-effect-12 span:nth-child(6) {
+    animation-delay: 0.5s;
+}
+
+@keyframes wave {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* 13. Bounce Text */
+.text-effect-13 {
+    font-size: 3rem;
+    display: flex;
+}
+
+.text-effect-13 span {
+    color: var(--text-primary);
+    animation: bounce13 0.6s ease infinite;
+}
+
+.text-effect-13 span:nth-child(odd) {
+    animation-delay: 0.1s;
+}
+
+.text-effect-13 span:nth-child(even) {
+    animation-delay: 0.2s;
+}
+
+@keyframes bounce13 {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+/* 14. Rotate Text */
+.text-effect-14 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    animation: rotate14 2s linear infinite;
+    display: inline-block;
+}
+
+@keyframes rotate14 {
+    0% {
+        transform: rotateY(0deg);
+    }
+
+    100% {
+        transform: rotateY(360deg);
+    }
+}
+
+/* 15. Fade In Out */
+.text-effect-15 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    animation: fade15 2s ease-in-out infinite;
+}
+
+@keyframes fade15 {
+
+    0%,
+    100% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+/* 16. Scale Pulse */
+.text-effect-16 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    animation: scalePulse 1s ease-in-out infinite;
+}
+
+@keyframes scalePulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+/* 17. Shake Text */
+.text-effect-17 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    animation: shake17 0.5s ease-in-out infinite;
+    display: inline-block;
+}
+
+@keyframes shake17 {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-5px);
+    }
+
+    75% {
+        transform: translateX(5px);
+    }
+}
+
+/* 18. Flip Text */
+.text-effect-18 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    animation: flip18 3s ease-in-out infinite;
+    display: inline-block;
+}
+
+@keyframes flip18 {
+
+    0%,
+    100% {
+        transform: rotateX(0deg);
+    }
+
+    50% {
+        transform: rotateX(180deg);
+    }
+}
+
+/* 19. Swing Text */
+.text-effect-19 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    animation: swing19 1s ease-in-out infinite;
+    display: inline-block;
+    transform-origin: top center;
+}
+
+@keyframes swing19 {
+
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(15deg);
+    }
+
+    75% {
+        transform: rotate(-15deg);
+    }
+}
+
+/* 20. Blur Reveal */
+.text-effect-20 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    animation: blurReveal 2s ease-in-out infinite;
+}
+
+@keyframes blurReveal {
+
+    0%,
+    100% {
+        filter: blur(10px);
+        opacity: 0.3;
+    }
+
+    50% {
+        filter: blur(0);
+        opacity: 1;
+    }
+}
+
+/* 21. Rainbow Gradient */
+.text-effect-21 {
+    font-size: 3rem;
+    background: linear-gradient(90deg, #ff0000, #ff7700, #ffdd00, #00ff00, #0077ff, #7700ff, #ff0077);
+    background-size: 400% 100%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: rainbow 3s linear infinite;
+}
+
+@keyframes rainbow {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 400% 50%;
+    }
+}
+
+/* 22. Animated Gradient */
+.text-effect-22 {
+    font-size: 3rem;
+    background: linear-gradient(270deg, #667eea, #764ba2, #f5576c, #667eea);
+    background-size: 600% 600%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradientShift 4s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* 23. Sunset Gradient */
+.text-effect-23 {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* 24. Ocean Gradient */
+.text-effect-24 {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #667eea 0%, #00d4ff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* 25. Fire Gradient */
+.text-effect-25 {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #ff512f 0%, #f09819 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* 26. Forest Gradient */
+.text-effect-26 {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #134e5e 0%, #71b280 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* 27. Holographic */
+.text-effect-27 {
+    font-size: 3rem;
+    background: linear-gradient(45deg, #ff0080, #ff8c00, #40e0d0, #ff0080);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: holographic 2s ease infinite;
+}
+
+@keyframes holographic {
+
+    0%,
+    100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+/* 28. Chrome Gradient */
+.text-effect-28 {
+    font-size: 3rem;
+    background: linear-gradient(180deg, #d4d4d4 0%, #a8a8a8 25%, #e8e8e8 50%, #a8a8a8 75%, #d4d4d4 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* 29. Candy Gradient */
+.text-effect-29 {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* 30. Neon Gradient */
+.text-effect-30 {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #00ff87 0%, #60efff 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 0 30px rgba(96, 239, 255, 0.5);
+}
+
+/* 31. Long Shadow */
+.text-effect-31 {
+    font-size: 3rem;
+    color: var(--accent-color);
+    text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.1), 2px 2px 0 rgba(0, 0, 0, 0.1), 3px 3px 0 rgba(0, 0, 0, 0.1), 4px 4px 0 rgba(0, 0, 0, 0.1), 5px 5px 0 rgba(0, 0, 0, 0.1), 6px 6px 0 rgba(0, 0, 0, 0.1), 7px 7px 0 rgba(0, 0, 0, 0.1), 8px 8px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* 32. Pop Shadow */
+.text-effect-32 {
+    font-size: 3rem;
+    color: #fff;
+    text-shadow: 0 1px 0 #ccc, 0 2px 0 #c9c9c9, 0 3px 0 #bbb, 0 4px 0 #b9b9b9, 0 5px 0 #aaa, 0 6px 1px rgba(0, 0, 0, .1), 0 0 5px rgba(0, 0, 0, .1), 0 1px 3px rgba(0, 0, 0, .3), 0 3px 5px rgba(0, 0, 0, .2), 0 5px 10px rgba(0, 0, 0, .25), 0 10px 10px rgba(0, 0, 0, .2), 0 20px 20px rgba(0, 0, 0, .15);
+}
+
+/* 33. Hard Shadow */
+.text-effect-33 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    text-shadow: 4px 4px 0 var(--accent-color);
+}
+
+/* 34. Soft Shadow */
+.text-effect-34 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3), 4px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* 35. Multiple Shadow */
+.text-effect-35 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    text-shadow: 1px 1px 0 #ff0000, 2px 2px 0 #ff7700, 3px 3px 0 #ffdd00, 4px 4px 0 #00ff00, 5px 5px 0 #0077ff;
+}
+
+/* 36. Blur Shadow */
+.text-effect-36 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    text-shadow: 0 0 10px var(--text-primary), 0 0 20px var(--text-primary), 0 0 30px var(--text-primary);
+}
+
+/* 37. Drop Shadow */
+.text-effect-37 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    filter: drop-shadow(4px 4px 2px rgba(0, 0, 0, 0.4));
+}
+
+/* 38. Perspective Shadow */
+.text-effect-38 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    text-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
+    transform: perspective(500px) rotateX(10deg);
+    display: inline-block;
+}
+
+/* 39. Animated Shadow */
+.text-effect-39 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    animation: shadowPulse 2s ease-in-out infinite;
+}
+
+@keyframes shadowPulse {
+
+    0%,
+    100% {
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    50% {
+        text-shadow: 8px 8px 16px rgba(0, 0, 0, 0.5);
+    }
+}
+
+/* 40. 3D Extrude Shadow */
+.text-effect-40 {
+    font-size: 3rem;
+    color: var(--accent-color);
+    text-shadow: 0 1px 0 hsl(210, 50%, 35%), 0 2px 0 hsl(210, 50%, 30%), 0 3px 0 hsl(210, 50%, 25%), 0 4px 0 hsl(210, 50%, 20%), 0 5px 0 hsl(210, 50%, 15%), 0 6px 1px rgba(0, 0, 0, .1), 0 0 5px rgba(0, 0, 0, .1), 0 1px 3px rgba(0, 0, 0, .3);
+}
+
+/* 41. Glitch Effect */
+.text-effect-41 {
+    font-size: 3rem;
+    color: var(--text-primary);
+    position: relative;
+    animation: glitch 1s infinite;
+}
+
+@keyframes glitch {
+
+    0%,
+    100% {
+        text-shadow: -2px 0 #ff0000, 2px 0 #00ffff;
+    }
+
+    25% {
+        text-shadow: 2px 0 #ff0000, -2px 0 #00ffff;
+    }
+
+    50% {
+        text-shadow: -1px 0 #ff0000, 1px 0 #00ffff;
+    }
+
+    75% {
+        text-shadow: 1px 0 #ff0000, -1px 0 #00ffff;
+    }
+}
+
+/* 42. Cyberpunk */
+.text-effect-42 {
+    font-size: 3rem;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 40px #ff00ff, 0 0 80px #ff00ff;
+    animation: cyberFlicker 0.15s infinite;
+}
+
+@keyframes cyberFlicker {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.8;
+    }
+}
+
+/* 43. Liquid Effect */
+.text-effect-43 {
+    font-size: 3rem;
+    color: var(--accent-color);
+    animation: liquid 3s ease-in-out infinite;
+    display: inline-block;
+}
+
+@keyframes liquid {
+
+    0%,
+    100% {
+        transform: skewX(0deg) scaleY(1);
+    }
+
+    25% {
+        transform: skewX(5deg) scaleY(0.95);
+    }
+
+    50% {
+        transform: skewX(0deg) scaleY(1.05);
+    }
+
+    75% {
+        transform: skewX(-5deg) scaleY(0.95);
+    }
+}
+
+/* 44. Fire Effect */
+.text-effect-44 {
+    font-size: 3rem;
+    color: #ff6600;
+    text-shadow: 0 -5px 4px #ffcc66, 2px -10px 6px #ffcc66, -2px -15px 11px #ff9933, 2px -25px 18px #ff6600;
+    animation: fireFlicker 0.2s infinite alternate;
+}
+
+@keyframes fireFlicker {
+    0% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0.9;
+    }
+}
+
+/* 45. Ice Effect */
+.text-effect-45 {
+    font-size: 3rem;
+    color: #a5f2f3;
+    text-shadow: 0 0 5px #fff, 0 0 10px #e0ffff, 0 0 15px #a5f2f3, 0 0 20px #87ceeb;
+}
+
+/* 46. Smoke Effect */
+.text-effect-46 {
+    font-size: 3rem;
+    color: #888;
+    text-shadow: 0 0 5px rgba(100, 100, 100, 0.5);
+    animation: smokeRise 3s ease-in-out infinite;
+}
+
+@keyframes smokeRise {
+
+    0%,
+    100% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateY(-10px) scale(1.02);
+        opacity: 0.8;
+    }
+}
+
+/* 47. Electric Effect */
+.text-effect-47 {
+    font-size: 3rem;
+    color: #fff;
+    text-shadow: 0 0 5px #fff, 0 0 10px #ffff00, 0 0 20px #ffff00, 0 0 40px #ff9900;
+    animation: electric 0.1s infinite alternate;
+}
+
+@keyframes electric {
+    0% {
+        text-shadow: 0 0 5px #fff, 0 0 10px #ffff00, 0 0 20px #ffff00;
+    }
+
+    100% {
+        text-shadow: 0 0 10px #fff, 0 0 20px #ffff00, 0 0 40px #ff9900;
+    }
+}
+
+/* 48. Matrix Effect */
+.text-effect-48 {
+    font-size: 3rem;
+    color: #00ff00;
+    text-shadow: 0 0 5px #00ff00, 0 0 10px #00ff00;
+    font-family: monospace;
+    animation: matrixFlicker 0.5s infinite;
+}
+
+@keyframes matrixFlicker {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
+}
+
+/* 49. Vintage Effect */
+.text-effect-49 {
+    font-size: 3rem;
+    color: #d4a574;
+    text-shadow: 2px 2px 0 #8b4513, 4px 4px 0 rgba(0, 0, 0, 0.2);
+    letter-spacing: 3px;
+}
+
+/* 50. Comic Effect */
+.text-effect-50 {
+    font-size: 3rem;
+    color: #ffff00;
+    text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000, 4px 4px 0 #ff0000;
+    font-weight: bold;
+}
